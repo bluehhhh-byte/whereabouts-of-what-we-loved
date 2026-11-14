@@ -123,7 +123,7 @@
   // What inspired the story — listed after the afterword. 소설은 해설 영상, 영화는 예고편, 음악은 음원.
   const INSPIRATIONS = [
     { kind: '소설', by: '무라카미 하루키', title: '도시와 그 불확실한 벽', year: 2023, url: 'https://www.youtube.com/watch?v=y1kxdlxZTLo' },
-    { kind: '책', by: '변학수', title: '내면의 수사학', year: 2008, url: 'https://www.yes24.com/24/AuthorFile/Author/134076' },
+    { kind: '책', by: '변학수', title: '문학적 기억의 탄생', year: 2008, url: 'https://www.yes24.com/24/AuthorFile/Author/134076' },
     { kind: '영화', by: '이창동', title: '가능한 사랑', year: 2026, url: 'https://www.youtube.com/watch?v=XkBZf4ogtXU' },
     { kind: '영화', by: '벨라 타르', title: '파멸', year: 1987, url: 'https://www.youtube.com/watch?v=x8LvUAdqkAE' },
     { kind: '영화', by: '이일하', title: '호루몽', year: 2025, url: 'https://www.youtube.com/watch?v=AB6sgYZ5jXs' },
