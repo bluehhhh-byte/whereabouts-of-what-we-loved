@@ -122,19 +122,110 @@
 
   // What inspired the story — listed after the afterword. 소설은 해설 영상, 영화는 예고편, 음악은 음원.
   const INSPIRATIONS = [
-    { kind: '소설', by: '무라카미 하루키', title: '도시와 그 불확실한 벽', year: 2023, url: 'https://www.youtube.com/watch?v=y1kxdlxZTLo' },
-    { kind: '책', by: '변학수', title: '문학적 기억의 탄생', year: 2008, url: 'https://www.yes24.com/24/AuthorFile/Author/134076' },
-    { kind: '영화', by: '이창동', title: '가능한 사랑', year: 2026, url: 'https://www.youtube.com/watch?v=XkBZf4ogtXU' },
-    { kind: '영화', by: '벨라 타르', title: '파멸', year: 1987, url: 'https://www.youtube.com/watch?v=x8LvUAdqkAE' },
-    { kind: '영화', by: '이일하', title: '호루몽', year: 2025, url: 'https://www.youtube.com/watch?v=AB6sgYZ5jXs' },
-    { kind: '음악', by: '기리보이', title: '농담처럼', year: 2020, url: 'https://www.youtube.com/watch?v=90lREWfo8Yk' },
-    { kind: '음악', by: '기리보이', title: '별이지고있다', year: 2019, url: 'https://www.youtube.com/watch?v=E22n0_btcqw' },
-    { kind: '음악', by: '토일, 릴러말즈, 로꼬', title: '시한부', year: 2021, url: 'https://www.youtube.com/watch?v=CUepagh0jfE' },
-    { kind: '음악', by: '기리보이, 유라', title: '괴물', year: 2025, url: 'https://www.youtube.com/watch?v=CLmhTi_4uFI' },
-    { kind: '음악', by: '기리보이, 헤이즈', title: '교통정리', year: 2019, url: 'https://www.youtube.com/watch?v=1x6pcgRXmPs' },
-    { kind: '음악', by: '릴보이, 기리보이', title: '시간이우리를바꿀수있다면', year: 2022, url: 'https://www.youtube.com/watch?v=AxkkFqUmKe4' },
-    { kind: '음악', by: '숀', title: '닫힌엔딩', year: 2021, url: 'https://www.youtube.com/watch?v=ElRzpodI8Ms' },
-    { kind: '음악', by: '백예린, 모니카, 립제이', title: '너머', year: 2022, url: 'https://www.youtube.com/watch?v=pqfI3BmlOwE' }
+      {
+          "kind": "소설",
+          "by": "무라카미 하루키",
+          "title": "도시와 그 불확실한 벽",
+          "year": 2023,
+          "url": "https://www.youtube.com/watch?v=y1kxdlxZTLo",
+          "note": "높은 벽에 둘러싸인 도시, 문 앞에 떼어 두고 들어가는 그림자, 오래된 꿈을 읽는 도서관."
+      },
+      {
+          "kind": "책",
+          "by": "변학수",
+          "title": "문학적 기억의 탄생",
+          "year": 2008,
+          "url": "https://www.yes24.com/24/AuthorFile/Author/134076",
+          "note": "기억은 저장되는 것이 아니라 다시 쓰이는 것이라는 생각."
+      },
+      {
+          "kind": "영화",
+          "by": "이창동",
+          "title": "가능한 사랑",
+          "year": 2026,
+          "url": "https://www.youtube.com/watch?v=XkBZf4ogtXU",
+          "note": "해고 노동자 부부와 그들을 찍는 감독 부부. 서로 다른 두 삶이 마주친 자리에서 묻는, 사랑은 아직 가능한가."
+      },
+      {
+          "kind": "영화",
+          "by": "벨라 타르",
+          "title": "파멸",
+          "year": 1987,
+          "url": "https://www.youtube.com/watch?v=x8LvUAdqkAE",
+          "note": "그치지 않는 비, 낡은 술집, 떠난 여자 곁을 맴도는 남자의 흑백 롱테이크."
+      },
+      {
+          "kind": "영화",
+          "by": "이일하",
+          "title": "호루몽",
+          "year": 2025,
+          "url": "https://www.youtube.com/watch?v=AB6sgYZ5jXs",
+          "note": "'버리는 것'이라는 뜻의 제목. 차별에 맞서 끝까지 싸운 재일교포 3세의 기록."
+      },
+      {
+          "kind": "음악",
+          "by": "기리보이",
+          "title": "농담처럼",
+          "year": 2020,
+          "url": "https://www.youtube.com/watch?v=90lREWfo8Yk",
+          "note": "농담 뒤에 숨겨 둔 고백, 늦게 알아차린 사랑."
+      },
+      {
+          "kind": "음악",
+          "by": "기리보이",
+          "title": "별이지고있다",
+          "year": 2019,
+          "url": "https://www.youtube.com/watch?v=E22n0_btcqw",
+          "note": "떠나는 사람을 미워하지 않으려 빛의 반대편에서 바라보는 마음."
+      },
+      {
+          "kind": "음악",
+          "by": "토일, 릴러말즈, 로꼬",
+          "title": "시한부",
+          "year": 2021,
+          "url": "https://www.youtube.com/watch?v=CUepagh0jfE",
+          "note": "끝을 알면서도 사랑하고, 떠난 뒤의 행복까지 빌어 주는 밤."
+      },
+      {
+          "kind": "음악",
+          "by": "기리보이, 유라",
+          "title": "괴물",
+          "year": 2025,
+          "url": "https://www.youtube.com/watch?v=CLmhTi_4uFI",
+          "note": "괴물이 휩쓴 도시에서 드러나는 사람들의 민낯과 내 안의 어두운 충동."
+      },
+      {
+          "kind": "음악",
+          "by": "기리보이, 헤이즈",
+          "title": "교통정리",
+          "year": 2019,
+          "url": "https://www.youtube.com/watch?v=1x6pcgRXmPs",
+          "note": "서로 부딪히는 관계에서 이제는 각자의 길을 정리하려는 마음."
+      },
+      {
+          "kind": "음악",
+          "by": "릴보이, 기리보이",
+          "title": "시간이우리를바꿀수있다면",
+          "year": 2022,
+          "url": "https://www.youtube.com/watch?v=AxkkFqUmKe4",
+          "note": "시간을 되돌리고 싶을 만큼 떠난 사람을 기다리는 마음."
+      },
+      {
+          "kind": "음악",
+          "by": "숀",
+          "title": "닫힌엔딩",
+          "year": 2021,
+          "url": "https://www.youtube.com/watch?v=ElRzpodI8Ms",
+          "note": "끝을 알면서도 덮지 못한 이야기, 혼자 걷는 길에 밟히는 어제."
+      },
+      {
+          "kind": "음악",
+          "by": "백예린, 모니카, 립제이",
+          "title": "너머",
+          "year": 2022,
+          "url": "https://www.youtube.com/watch?v=pqfI3BmlOwE",
+          "note": "서로 보이지 않고 들리지 않아도 각자의 자리에서 계속 노래하는 마음."
+      }
   ];
 
   // Signs and inscriptions quoted in the text → bold
@@ -436,17 +527,19 @@
   // Afterword blocks, each a paginatable item; the inspiration list is one block so it stays on a single page
   const AFTERWORD_ITEMS = AFTERWORD_PARAS.map((t) => t === '*' ? '<p class="novel-para credits-para credits-break">＊</p>' : `<p class="novel-para credits-para">${escapeHtml(t)}</p>`);
   const SIGNATURE_HTML = (AFTERWORD_SIGNATURE ? `<p class="novel-para credits-para credits-signature">${escapeHtml(AFTERWORD_SIGNATURE)}</p>` : '') + '<div class="credits-top credits-end-bottom"><span class="credits-end-mark">끝</span></div>';
-  const INSPIRATIONS_HTML = '<div class="credits-refs"><p class="credits-ref-head">이 이야기에 영감을 준 것들</p>' +
-    INSPIRATIONS.map((r, i) => `<p class="credits-ref"><a href="${r.url}" target="_blank" rel="noopener"><span class="ref-no">${i + 1}.</span> <span class="ref-kind">(${r.kind})</span> ${escapeHtml(r.by)}, 〈${escapeHtml(r.title)}〉 ${r.year ? `<span class="ref-year">(${r.year})</span>` : ''}</a></p>`).join('') +
-    '</div>';
+  // One item per entry so a long list can run onto a second page; each entry may carry a one-line note
+  const INSPIRATION_ITEMS = ['<p class="credits-ref-head">이 이야기에 영감을 준 것들</p>'].concat(
+    INSPIRATIONS.map((r, i) => `<p class="credits-ref${r.note ? ' has-note' : ''}"><a href="${r.url}" target="_blank" rel="noopener"><span class="ref-no">${i + 1}.</span> <span class="ref-kind">(${r.kind})</span> ${escapeHtml(r.by)}, 〈${escapeHtml(r.title)}〉 ${r.year ? `<span class="ref-year">(${r.year})</span>` : ''}</a>${r.note ? `<span class="credits-ref-note">${escapeHtml(r.note)}</span>` : ''}</p>`));
+  const INSPIRATIONS_HTML = '<div class="credits-refs">' + INSPIRATION_ITEMS.join('') + '</div>';
   const creditsItemHtml = (html) => html;
 
   // Each inspiration line stays on one line: shrink the font until it fits (phones are narrow)
   function fitRefLines(root) {
     root.querySelectorAll('.credits-ref').forEach((p) => {
+      const link = p.querySelector('a') || p;
       let size = 13;
       p.style.fontSize = size + 'px';
-      while (p.scrollWidth > p.clientWidth && size > 9) { size -= 0.5; p.style.fontSize = size + 'px'; }
+      while (link.getBoundingClientRect().width > p.clientWidth && size > 9) { size -= 0.5; p.style.fontSize = size + 'px'; }
     });
   }
 
@@ -524,7 +617,7 @@
     // Signature is the tail: it never sits alone, the last paragraph moves with it if needed
     fillPages(measureBody, maxBodyHeight, AFTERWORD_ITEMS, creditsItemHtml, CREDITS_TOP_HTML, SIGNATURE_HTML).forEach((pg) => pushCredits(pg, 0));
     // Inspirations always open a fresh page, with the back-to-cover button beneath
-    fillPages(measureBody, maxBodyHeight, [INSPIRATIONS_HTML], creditsItemHtml, '', creditsBottomHtml(true)).forEach((pg) => pushCredits(pg, AFTERWORD_ITEMS.length));
+    fillPages(measureBody, maxBodyHeight, INSPIRATION_ITEMS, creditsItemHtml, '', creditsBottomHtml(true)).forEach((pg) => pushCredits(pg, AFTERWORD_ITEMS.length));
     measureBody.classList.remove('credits-page');
     state.pages = pages;
     state.chapterStartPages = chapterStartPages;
