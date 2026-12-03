@@ -1,0 +1,8 @@
+{
+  "_설명": "단편소설 낭독 목소리: 오디오 드라마판의 해설 목소리(차분한 중저음 남성) 하나로 처음부터 끝까지 읽는다. 대사 줄 규칙이 걸리는 문단도 모두 이 목소리로 읽도록 speakers를 비워 두고 fallback을 같은 목소리로 한다.",
+  "narrator": {"voice": "ko-KR-HyunsuMultilingualNeural", "rate": "-6%", "pitch": "-8Hz"},
+  "screen":   {"voice": "ko-KR-HyunsuMultilingualNeural", "rate": "-6%", "pitch": "-8Hz"},
+  "fallback": {"voice": "ko-KR-HyunsuMultilingualNeural", "rate": "-6%", "pitch": "-8Hz"},
+  "aliases": {},
+  "speakers": {}
+}
